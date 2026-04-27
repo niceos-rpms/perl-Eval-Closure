@@ -1,0 +1,118 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://metacpan.org/pod/Eval::Closure"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "Artistic-1.0-Perl"
+          }
+        }
+      ],
+      "name": "perl-Eval-Closure",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "perl-Eval-Closure"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "0.14-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "bcbd4e1233770b5527eb11ee6a8121d792c1ed8240e4e289e9792a8d495c38d4"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "b12901c4dad701a093560d3cddae3f9f7c5664d8086a4dbc42b6e9ecb2cf7448"
+        }
+      ],
+      "purl": "pkg:rpm/perl-Eval-Closure@0.14-1",
+      "type": "library",
+      "version": "0.14-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "ea0944f2f5ec98d895bef6d503e6e4a376fea6383a6bc64c7670d46ff2218cad"
+        }
+      ],
+      "name": "Eval-Closure-0.14.tar.gz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://cpan.metacpan.org/authors/id/D/DO/DOY/Eval-Closure-0.14.tar.gz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "Eval-Closure-0.14.tar.gz"
+        }
+      ],
+      "type": "file"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://metacpan.org/pod/Eval::Closure"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "Artistic-1.0-Perl"
+          }
+        }
+      ],
+      "name": "perl-Eval-Closure",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "perl-Eval-Closure"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "0.14-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "bcbd4e1233770b5527eb11ee6a8121d792c1ed8240e4e289e9792a8d495c38d4"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "b12901c4dad701a093560d3cddae3f9f7c5664d8086a4dbc42b6e9ecb2cf7448"
+        }
+      ],
+      "purl": "pkg:rpm/perl-Eval-Closure@0.14-1",
+      "type": "library",
+      "version": "0.14-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}

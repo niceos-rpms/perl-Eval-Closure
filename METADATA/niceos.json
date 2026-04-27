@@ -1,0 +1,101 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.15,
+      "cpe": "cpe:2.3:a:perl-eval-closure:perl-eval-closure:*:*:*:*:*:*:*:*",
+      "reason": "fallback package name"
+    }
+  ],
+  "dependencies_from_spec": {
+    "BuildRequires": [
+      "perl",
+      "perl(ExtUtils::MakeMaker)",
+      "perl(Test::Fatal) >= 0.017",
+      "perl(Test::Requires) >= 0.11"
+    ],
+    "Requires": [
+      "perl"
+    ]
+  },
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_rpm": "pkg:rpm/perl-Eval-Closure@0.14-1"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": false,
+      "name": null,
+      "version": null
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": false,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "b12901c4dad701a093560d3cddae3f9f7c5664d8086a4dbc42b6e9ecb2cf7448",
+  "metadata_format": 2,
+  "package_dir": "perl-Eval-Closure",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/perl-Eval-Closure.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "Eval-Closure-0.14.tar.gz",
+        "gost12": "e0c068d37961fb0eaee75d52e7629027cf15cd679c014900752c7600fb487284",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "Eval-Closure-0.14.tar.gz",
+        "remote_url": "https://cpan.metacpan.org/authors/id/D/DO/DOY/Eval-Closure-0.14.tar.gz",
+        "sha256": "ea0944f2f5ec98d895bef6d503e6e4a376fea6383a6bc64c7670d46ff2218cad",
+        "size": 20128,
+        "token": "https://cpan.metacpan.org/authors/id/D/DO/DOY/Eval-Closure-0.14.tar.gz",
+        "wanted": "Eval-Closure-0.14.tar.gz"
+      }
+    ],
+    "patches_total": 0,
+    "sources_total": 1,
+    "total": 1
+  },
+  "spec": {
+    "epoch": null,
+    "evr": "0.14-1",
+    "gost12": "8620338baa349df5618aff97aeb1f630d6daa6cc1e8a48f27cb2d481ccf38178",
+    "license": "Artistic-1.0-Perl",
+    "name_tag": "perl-Eval-Closure",
+    "preprocessed_sha256": "ef18eff04882a1fcda98e190fcbcaeeaa08eeca423b4dce79a8f29961daf4eb5",
+    "release": "1",
+    "sha256": "bcbd4e1233770b5527eb11ee6a8121d792c1ed8240e4e289e9792a8d495c38d4",
+    "summary": "Evaluate closures in a safe environment",
+    "url": "https://metacpan.org/pod/Eval::Closure",
+    "version": "0.14"
+  },
+  "upstream_hints": {
+    "github": [],
+    "gitlab": [],
+    "hosts": [
+      "cpan.metacpan.org",
+      "metacpan.org"
+    ]
+  }
+}

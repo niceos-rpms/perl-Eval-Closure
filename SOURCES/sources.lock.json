@@ -1,0 +1,42 @@
+{
+  "counts": {
+    "patches": 0,
+    "sources": 1,
+    "total": 1
+  },
+  "items": [
+    {
+      "dst_name": "Eval-Closure-0.14.tar.gz",
+      "gost12": "e0c068d37961fb0eaee75d52e7629027cf15cd679c014900752c7600fb487284",
+      "index": 0,
+      "kind": "Source",
+      "pool_path": "Eval-Closure-0.14.tar.gz",
+      "remote_url": "https://cpan.metacpan.org/authors/id/D/DO/DOY/Eval-Closure-0.14.tar.gz",
+      "sha256": "ea0944f2f5ec98d895bef6d503e6e4a376fea6383a6bc64c7670d46ff2218cad",
+      "size": 20128,
+      "token": "https://cpan.metacpan.org/authors/id/D/DO/DOY/Eval-Closure-0.14.tar.gz",
+      "wanted": "Eval-Closure-0.14.tar.gz"
+    }
+  ],
+  "lock_format": 2,
+  "package": {
+    "dir": "perl-Eval-Closure",
+    "dir_policy": "spec-basename",
+    "epoch": null,
+    "evr": "0.14-1",
+    "name": "perl-Eval-Closure",
+    "release": "1",
+    "version": "0.14"
+  },
+  "rpmspec_context": {
+    "defines": [],
+    "with": [],
+    "without": []
+  },
+  "spec": {
+    "file": "perl-Eval-Closure.spec",
+    "gost12": "8620338baa349df5618aff97aeb1f630d6daa6cc1e8a48f27cb2d481ccf38178",
+    "preprocessed_sha256": "ef18eff04882a1fcda98e190fcbcaeeaa08eeca423b4dce79a8f29961daf4eb5",
+    "sha256": "bcbd4e1233770b5527eb11ee6a8121d792c1ed8240e4e289e9792a8d495c38d4"
+  }
+}
